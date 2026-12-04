@@ -1,7 +1,5 @@
 # Raslene-Hamadi
-<p align="center">
-  <img src="banner.svg" alt="Raslene Hamadi - Cybersecurity and Cloud Security" width="100%">
-</p>
+
 
 <p align="center">
   <a href="https://www.linkedin.com/in/raslene-hamadi-403736385">LinkedIn</a> /
